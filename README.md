@@ -1,12 +1,12 @@
-# 💧 Drinking Water Access: Where Should an NGO Invest?
+# Drinking Water Access: Where Should an NGO Invest?
 
 **802 million people still had no basic drinking water service in 2016. With one grant, one area of expertise and one country to choose, where would an NGO have the most impact?** An interactive Tableau dashboard that takes the reader from the world view to a country shortlist, with a political risk slider that changes the recommendation.
 
 [![Recommendation page: the stability slider changes the priority country](images/stability_slider.gif)](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/Home)
 
-👉 **[Open the dashboard on Tableau Public](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/Home)** · [Guided Story](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/DWFAStory) · Project 10 of the OpenClassrooms Data Analyst program · The dashboard and the slides are in French.
+**[Open the dashboard on Tableau Public](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/Home)** · [Guided Story](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/DWFAStory) · Project 10 of the OpenClassrooms Data Analyst program · The dashboard and the slides are in French.
 
-## 📋 Business context
+## Business context
 
 Drinking Water For All (DWFA) is an NGO (fictional case) with three areas of expertise: **creating** drinking water services, **modernising** existing ones, and **consulting** governments on their water policy. It has applied for a grant. If the grant is approved, DWFA will invest in **one** area, in a country still to be chosen.
 
@@ -17,7 +17,7 @@ The mission head asked for a dashboard to identify the countries that struggle w
 - **A filter to exclude countries too unstable** for a lasting project, which the user can change.
 - **A blue palette** (the colour of water), an accessible dashboard, and a framing document with a blueprint before building.
 
-## 🎯 Key results
+## Key results
 
 Reference year 2016, the only year with WASH mortality data. Every figure is recomputed from the raw files by [`validation/check_kpis.py`](validation/check_kpis.py) ([output](validation/kpi_check.md)) and matches the dashboard.
 
@@ -28,7 +28,7 @@ Reference year 2016, the only year with WASH mortality data. Every figure is rec
 - **Modernisation cannot be ranked reliably in Africa.** Only 7 of the 47 countries report safely managed water. Where they do, up to half of the population has a basic source but no safely managed water (Nigeria, 50 points).
 - **Consulting has a limited reach.** Only 9 African countries have a stability index of 0 or more, and the most stable ones already have efficient water policies (Mauritius and Seychelles score above 94 out of 100).
 
-## 🖼️ Dashboard
+## Dashboard
 
 Six pages, a Story that walks through them in order, and a data quality page.
 
@@ -55,7 +55,7 @@ Six pages, a Story that walks through them in order, and a data quality page.
 
 </details>
 
-## 📁 Data
+## Data
 
 | Source | Content | Grain |
 |---|---|---|
@@ -68,7 +68,7 @@ Six pages, a Story that walks through them in order, and a data quality page.
 
 The data provided for the case study is in [`data/raw/`](data/raw), and the World Bank data, raw and prepared, in [`data/external/`](data/external). Details, coverage and known gaps: [`data/README.md`](data/README.md).
 
-## 🔬 Approach
+## Approach
 
 ```mermaid
 flowchart LR
@@ -98,11 +98,11 @@ All the calculated fields, with their formulas and the reason for each, are in [
 
 **From blueprint to dashboard.** The framing document listed ten user needs, each with its measures, chart type and view (see the [presentation](docs/presentation_fr.pdf), slides 8 and 9). The dashboard then grew from three views to six pages: the scatter plots moved to a dedicated Opportunities page, the world view kept a single world curve instead of one per region, and a Recommendation page was added to lead the reader to a decision.
 
-## 🔁 What this repository adds
+## What this repository adds
 
 The presentation given at the defence focused on the method (constraints, data model, preprocessing) and left the results to the live demo. This repository adds two things: the findings written as messages for DWFA, each with its figure, its meaning and its limit (see Key results), and an independent Python check of every figure quoted.
 
-## 🎓 Skills
+## Skills
 
 - Turn a client brief and a meeting report into views, indicators and a blueprint
 - Model data with mixed grains: choose between joins and relations
@@ -112,7 +112,7 @@ The presentation given at the defence focused on the method (constraints, data m
 - Tell a story with a Tableau Story, from context to recommendation
 - Check the dashboard's figures independently in Python
 
-## 🛠️ Tech stack
+## Tech stack
 
 | Tool | Use |
 |---|---|
@@ -121,7 +121,7 @@ The presentation given at the defence focused on the method (constraints, data m
 | Python, pandas | World Bank data preparation, independent check of the dashboard figures |
 | World Bank API | GDP per capita, land area and density |
 
-## 🗂️ Repository structure
+## Repository structure
 
 ```
 ├── dashboard/
@@ -140,7 +140,7 @@ The presentation given at the defence focused on the method (constraints, data m
 └── requirements.txt
 ```
 
-## ▶️ How to reproduce
+## How to reproduce
 
 **Dashboard:** open the [Tableau Public version](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/Home), or open `dashboard/dwfa_drinking_water_dashboard.twbx` in Tableau Desktop or the free Tableau Public app. The data is embedded in the workbook.
 
@@ -152,7 +152,7 @@ python data/external/prepare_world_bank.py   # rebuilds the World Bank CSV from 
 python validation/check_kpis.py              # writes validation/kpi_check.md
 ```
 
-## ⚠️ Limitations
+## Limitations
 
 - **Old data.** Access stops in 2017 and mortality exists for 2016 only. The latest WHO/UNICEF JMP release should replace it before any decision.
 - **WASH mortality mixes water, sanitation and hygiene.** It cannot isolate the effect of drinking water alone.
@@ -161,12 +161,12 @@ python validation/check_kpis.py              # writes validation/kpi_check.md
 - **The efficiency score is a choice.** Equal weights and a log scale are argued, not derived from the data. Another weighting would change the consulting ranking.
 - **The shortlist is a starting point.** Field teams and local partners would need to confirm it, and the cost of a project per person reached is missing from the data.
 
-## 🔒 Privacy and licence
+## Privacy and licence
 
 The data describes countries. It contains no personal data. The meeting report and the template provided by OpenClassrooms are not published.
 
 The MIT licence covers the code and the documentation. The data belongs to its sources: WHO, FAO, and the World Bank (CC BY 4.0).
 
-## 👤 Author
+## Author
 
 **Bader B.**, Data Analyst in training at OpenClassrooms
