@@ -2,6 +2,8 @@
 
 **802 million people still had no basic drinking water service in 2016. With one grant, one area of expertise and one country to choose, where would an NGO have the most impact?** An interactive Tableau dashboard that takes the reader from the world view to a country shortlist, with a political risk slider that changes the recommendation.
 
+### Open online: [Presentation](https://bader.page/drinking-water-access-tableau-dashboard/) &nbsp;·&nbsp; [Live dashboard](https://bader.page/drinking-water-access-tableau-dashboard/dashboard.html)
+
 [![Recommendation page: the stability slider changes the priority country](images/stability_slider.gif)](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/Home)
 
 **[Open the dashboard on Tableau Public](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/Home)** · [Guided Story](https://public.tableau.com/app/profile/bader.b./viz/P10_DWFA_FR/DWFAStory) · Project 10 of the OpenClassrooms Data Analyst program · The dashboard and the slides are in French.
